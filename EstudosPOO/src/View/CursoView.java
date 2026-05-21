@@ -53,7 +53,7 @@ public class CursoView {
                     break;
             }
         }
-    }
+    } 
 
     private Aluno cadastrarAluno(){
         System.out.println("Digite o Nome do Aluno");
